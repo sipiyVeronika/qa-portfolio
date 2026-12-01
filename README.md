@@ -8,3 +8,10 @@
 - **Инструменты:** Git, DevTools, Charles Proxy (Map Remote, Breakpoint, Rewrite).
 - **Базы данных:** SQL (SELECT, JOIN, подзапросы).
 - **Языки:** Английский (B1+).
+
+
+**[Примеры позитивного и негативного тест-кейсов](test_cases.md)
+**[Примеры баг-репортов](bags.md)
+За основу взят сайт Swag Labs https://www.saucedemo.com/
+
+
