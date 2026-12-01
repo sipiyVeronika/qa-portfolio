@@ -11,7 +11,7 @@
 
 
 **[Позитивный и негативный тест-кейсы](test_cases.md)**<br />
-**[Баг-репорты](bags.md)**<br />
-За основу взят сайт Swag Labs [https://www.saucedemo.com/](https://www.saucedemo.com/)
+**[Баг-репорт](bag.md)**<br />
+За основу взят сайт [Swag Labs](https://www.saucedemo.com/)
 
 
