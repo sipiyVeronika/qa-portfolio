@@ -1,2 +1,10 @@
-# qa-portfolio
-QA engineer portfolio (based on School 21 projects)
+## Привет, я Вероника
+
+Начинающий manual тестировщик. Завершаю обучение по программе QA Engineer в **School 21** и нахожусь в поиске стажировки / постоянной работы.
+
+В рамках учебных проектов я сформировала следующий стек:
+- **Manual:** тест-кейсы, чек-листы, баг-репорты, тест-дизайн.
+- **API:** Postman (коллекции, сниппеты, проверки), REST API.
+- **Инструменты:** Git, DevTools, Charles Proxy (Map Remote, Breakpoint, Rewrite).
+- **Базы данных:** SQL (SELECT, JOIN, подзапросы).
+- **Языки:** Английский (B1+).
