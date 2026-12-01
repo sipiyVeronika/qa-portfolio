@@ -7,7 +7,7 @@
 ### 🛠 В рамках учебных проектов я сформировала стек навыков:
 - **Manual:** тест-кейсы, чек-листы, баг-репорты, тест-дизайн.
 - **API:** Postman (коллекции, сниппеты, проверки), REST API.
-- **Инструменты:** Git, DevTools, Charles Proxy (Map Remote, Breakpoint, Rewrite).
+- **Инструменты:** Git, DevTools, Charles Proxy (Map Remote, Breakpoint, Rewrite, Throttling).
 - **Базы данных:** SQL (SELECT, JOIN, подзапросы).
 - **Языки:** Английский (B1+).
 
