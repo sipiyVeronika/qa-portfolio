@@ -25,6 +25,7 @@
 **[Тестовый сценарий](test_scenario.md)**
 
 **Схема переходов и состояний для [страницы авторизации](https://applicant.21-school.ru/auth)**<br />
+
 ![](./images/scheme.png)
 
 **[Чек-лист Black-box]()**
